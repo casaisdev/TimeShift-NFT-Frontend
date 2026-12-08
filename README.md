@@ -51,7 +51,7 @@ A cutting-edge frontend for minting and visualizing **dynamic NFTs** on the Sepo
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/casaislabs/TimeShift-NFT-Frontend.git
+git clone https://github.com/casaisdev/TimeShift-NFT-Frontend.git
 cd TimeShift-NFT-Frontend
 npm install
 ```
@@ -60,7 +60,7 @@ npm install
 
 ### Smart Contract Reference
 
-- **Contract Source Code:** [View on GitHub](https://github.com/casaislabs/TimeShift-NFT)
+- **Contract Source Code:** [View on GitHub](https://github.com/casaisdev/TimeShift-NFT)
 - **Deployed Address (Sepolia):** [`0xA7FF038011ab80e0837262c9BAe3814352317cF4`](https://sepolia.etherscan.io/address/0xA7FF038011ab80e0837262c9BAe3814352317cF4) (View on Etherscan)
 
 > The smart contract is open source. You can review, audit, or fork it from the repository above.
